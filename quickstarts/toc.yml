@@ -32,6 +32,7 @@ toc:
       - filepath: "connect-to-vantage/configure-odbc/_index.md"
         children:
           - filepath: "connect-to-vantage/configure-odbc/odbc.ubuntu.md"
+      - filepath: "docs-mcp/connect-to-docs-mcp.md"
   - filepath: "manage-data/_index.md"
     children:
       - filepath: "manage-data/nos.md"
